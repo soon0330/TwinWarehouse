@@ -1,0 +1,26 @@
+# Folders Unity generates by itself (large, never commit them)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Build outputs and OS files
+*.apk
+*.aab
+*.unitypackage
+Thumbs.db
+.DS_Store
